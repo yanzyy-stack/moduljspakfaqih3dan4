@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Dynamic Table
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="page">
+   <a class="toplink" href="index.html">
+    &larr; Kembali ke beranda
+   </a>
+   <h1>
+    Dynamic Table
+   </h1>
+   <p>
+    Bagas Ardiansyah &middot; XI RPL &middot; Absen 09
+   </p>
+   <section class="panel">
+    <h2>
+     Data Siswa
+    </h2>
+    <div class="form-row">
+     <div class="field">
+      <label for="nama">
+       Nama
+      </label>
+      <input id="nama" placeholder="Nama siswa"/>
+     </div>
+     <div class="field">
+      <label for="jurusan">
+       Jurusan
+      </label>
+      <select id="jurusan">
+       <option>
+        Rekayasa Perangkat Lunak
+       </option>
+       <option>
+        Teknik Komputer dan Jaringan
+       </option>
+      </select>
+     </div>
+     <div class="field">
+      <label for="alamat">
+       Alamat
+      </label>
+      <input id="alamat" placeholder="Kota asal"/>
+     </div>
+    </div>
+    <button id="saveButton" onclick="simpan()">
+     Tambah Data
+    </button>
+    <button class="secondary" onclick="batalEdit()">
+     Batal
+    </button>
+    <div class="table-wrap">
+     <table>
+      <thead>
+       <tr>
+        <th>
+         Nama
+        </th>
+        <th>
+         Jurusan
+        </th>
+        <th>
+         Alamat
+        </th>
+        <th>
+         Aksi
+        </th>
+       </tr>
+      </thead>
+      <tbody id="tabel-siswa">
+       <tr>
+        <td>
+         Noerdeen
+        </td>
+        <td>
+         Rekayasa Perangkat Lunak
+        </td>
+        <td>
+         Blitar
+        </td>
+        <td>
+         <button onclick="editBaris(this)">
+          Edit
+         </button>
+         <button class="danger" onclick="hapusBaris(this)">
+          Hapus
+         </button>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Atayew
+        </td>
+        <td>
+         Teknik Komputer dan Jaringan
+        </td>
+        <td>
+         Madiun
+        </td>
+        <td>
+         <button onclick="editBaris(this)">
+          Edit
+         </button>
+         <button class="danger" onclick="hapusBaris(this)">
+          Hapus
+         </button>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <script src="js/dynamic-table.js">
+  </script>
+ </body>
+</html>
+

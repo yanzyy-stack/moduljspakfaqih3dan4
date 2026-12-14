@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Change Style dan Class List
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="page">
+   <a class="toplink" href="index.html">
+    &larr; Kembali ke beranda
+   </a>
+   <h1>
+ Change Style &amp; Class List
+   </h1>
+   <p>
+Bagas Ardiansyah &middot; XI RPL &middot; Absen 09
+   </p>
+   <section class="panel">
+    <h2>
+     Change Style
+    </h2>
+    <div class="form-row">
+     <div class="field">
+      <label for="width">
+       Lebar (px)
+      </label>
+      <input id="width" max="600" min="20" type="number" value="180"/>
+     </div>
+     <div class="field">
+      <label for="height">
+       Tinggi (px)
+      </label>
+      <input id="height" max="400" min="20" type="number" value="120"/>
+     </div>
+     <div class="field">
+      <label for="color">
+       Warna
+      </label>
+      <input id="color" type="color" value="#2563a6"/>
+     </div>
+    </div>
+    <button onclick="ubahStyle()">
+     Terapkan Style
+    </button>
+    <div class="shape" id="square">
+    </div>
+   </section>
+   <section class="panel">
+    <h2>
+     Class List
+    </h2>
+    <div class="notice" id="pesan">
+     Pesan ini dapat diubah jenis tampilannya.
+    </div>
+    <p>
+     Pilih jenis alert:
+    </p>
+    <button onclick="ubahClass('primary')">
+     Primary
+    </button>
+    <button class="danger" onclick="ubahClass('danger')">
+     Danger
+    </button>
+    <button onclick="ubahClass('warning')" style="background:#b7791f">
+     Warning
+    </button>
+    <button class="success" onclick="ubahClass('success')">
+     Success
+    </button>
+    <button class="secondary" onclick="ubahClass('secondary')">
+     Secondary
+    </button>
+   </section>
+  </main>
+  <script src="js/change-style.js">
+  </script>
+ </body>
+</html>
+

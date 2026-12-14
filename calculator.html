@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Kalkulator Sederhana
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="page">
+   <a class="toplink" href="index.html">
+    &larr; Kembali ke beranda
+   </a>
+   <h1>
+   Kalkulator Sederhana
+   </h1>
+   <p>
+    Bagas Ardiansyah &middot; XI RPL &middot; Absen 09
+   </p>
+   <section class="panel calculator">
+    <h2>
+     Basic Calculator
+    </h2>
+    <input aria-label="Layar kalkulator" class="screen" id="screen" readonly=""/>
+    <div class="keys">
+     <button onclick="angka('7')">
+      7
+     </button>
+     <button onclick="angka('8')">
+      8
+     </button>
+     <button onclick="angka('9')">
+      9
+     </button>
+     <button class="secondary" onclick="operasi('/')">
+      &divide;
+     </button>
+     <button onclick="angka('4')">
+      4
+     </button>
+     <button onclick="angka('5')">
+      5
+     </button>
+     <button onclick="angka('6')">
+      6
+     </button>
+     <button class="secondary" onclick="operasi('*')">
+      &times;
+     </button>
+     <button onclick="angka('1')">
+      1
+     </button>
+     <button onclick="angka('2')">
+      2
+     </button>
+     <button onclick="angka('3')">
+      3
+     </button>
+     <button class="secondary" onclick="operasi('-')">
+      &minus;
+     </button>
+     <button onclick="angka('0')">
+      0
+     </button>
+     <button onclick="resetKalkulator()">
+      CE
+     </button>
+     <button class="success" onclick="hasil()">
+      =
+     </button>
+     <button class="secondary" onclick="operasi('+')">
+      +
+     </button>
+    </div>
+    <p aria-live="polite" class="result" id="status">
+     Masukkan angka untuk memulai.
+    </p>
+   </section>
+  </main>
+  <script src="js/calculator.js">
+  </script>
+ </body>
+</html>
+

@@ -1,0 +1,247 @@
+* {
+    box-sizing:border-box;
+}
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f3f6fb;
+    color:#1d2939;
+    line-height:1.6;
+}
+.hero {
+    background:linear-gradient(130deg,#14213d,#2563a6);
+    color:white;
+    padding:48px max(6%,calc((100% - 1080px)/2)) 40px;
+}
+.hero h1 {
+    font-size:clamp(2rem,5vw,3rem);
+    margin:5px 0;
+}
+.hero p {
+    margin:6px 0;
+}
+.eyebrow {
+    letter-spacing:2px;
+    font-size:.8rem;
+    font-weight:bold;
+    color:#b9d9ff;
+}
+.identity {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:24px;
+}
+.identity span {
+    background:#ffffff1c;
+    border:1px solid #ffffff45;
+    border-radius:9px;
+    padding:8px 13px;
+}
+.container {
+    max-width:1080px;
+    margin:35px auto;
+    padding:0 20px;
+}
+.cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:16px;
+}
+.card,.panel {
+    background:white;
+    border:1px solid #e2e8f0;
+    border-radius:14px;
+    padding:22px;
+    box-shadow:0 5px 18px #1d29390b;
+}
+.card {
+    color:inherit;
+    text-decoration:none;
+    transition:.2s;
+}
+.card:hover {
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px #1d29391c;
+}
+.number {
+    color:#2563a6;
+    font-weight:bold;
+}
+.card h3 {
+    margin:8px 0;
+}
+.card p {
+    color:#667085;
+    min-height:50px;
+}
+.link {
+    color:#2563a6;
+    font-weight:bold;
+}
+.page {
+    max-width:850px;
+    margin:32px auto;
+    padding:0 18px;
+}
+.toplink {
+    display:inline-block;
+    margin-bottom:18px;
+    color:#2563a6;
+    text-decoration:none;
+    font-weight:bold;
+}
+.panel {
+    margin:16px 0;
+}
+.panel h2 {
+    margin-top:0;
+}
+.form-row {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    align-items:end;
+}
+.field {
+    flex:1;
+    min-width:150px;
+}
+label {
+    display:block;
+    font-weight:bold;
+    margin:8px 0 5px;
+}
+input,select {
+    width:100%;
+    padding:11px;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    font:inherit;
+}
+button,.btn {
+    border:0;
+    border-radius:8px;
+    background:#2563a6;
+    color:white;
+    padding:11px 16px;
+    font:inherit;
+    cursor:pointer;
+    margin:5px 4px 5px 0;
+}
+button:hover {
+    filter:brightness(.92);
+}
+.secondary {
+    background:#475467;
+}
+.danger {
+    background:#c0392b;
+}
+.success {
+    background:#16804a;
+}
+.result {
+    font-weight:bold;
+    margin-top:12px;
+    padding:12px;
+    background:#eef6ff;
+    border-radius:8px;
+    min-height:24px;
+}
+.shape {
+    width:180px;
+    height:120px;
+    background:#2563a6;
+    border-radius:8px;
+    margin:15px 0;
+    transition:.2s;
+}
+.notice {
+    padding:16px;
+    border-radius:8px;
+    background:#f2f4f7;
+    border:1px solid #d0d5dd;
+}
+.alert-primary {
+    background:#dbeafe;
+    color:#1e40af;
+}
+.alert-danger {
+    background:#fee2e2;
+    color:#991b1b;
+}
+.alert-warning {
+    background:#fef3c7;
+    color:#92400e;
+}
+.alert-success {
+    background:#dcfce7;
+    color:#166534;
+}
+.alert-dark {
+    background:#344054;
+    color:white;
+}
+.alert-secondary {
+    background:#e4e7ec;
+    color:#344054;
+}
+table {
+    width:100%;
+    border-collapse:collapse;
+    margin-top:12px;
+}
+th,td {
+    padding:10px;
+    border-bottom:1px solid #e4e7ec;
+    text-align:left;
+}
+th {
+    background:#f2f4f7;
+}
+.table-wrap {
+    overflow-x:auto;
+}
+.calculator {
+    max-width:340px;
+}
+.screen {
+    font-size:2rem;
+    text-align:right;
+    margin-bottom:10px;
+    background:#f8fafc;
+}
+.keys {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:7px;
+}
+.keys button {
+    margin:0;
+    font-size:1.2rem;
+    padding:14px;
+}
+.wide {
+    grid-column:span 2;
+}
+footer {
+    text-align:center;
+    color:#667085;
+    padding:30px;
+}
+@media(max-width:550px) {
+    .hero {
+        padding:35px 20px;
+    }
+    .identity {
+        display:grid;
+        gap:8px;
+    }
+    .form-row {
+        display:block;
+    }
+    .field {
+        margin-bottom:10px;
+    }
+}

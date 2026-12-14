@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Alert JavaScript
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="page">
+   <a class="toplink" href="index.html">
+    &larr; Kembali ke beranda
+   </a>
+   <h1>
+ Alert JavaScript
+   </h1>
+   <p>
+    Bagas Ardiansyah &middot; XI RPL &middot; Absen 09
+   </p>
+   <section class="panel">
+    <h2>
+     Basic Alert
+    </h2>
+    <button onclick="alert('Terima kasih sudah mengeklik tombol!')">
+     Click on Me
+    </button>
+    <button onmouseover="alert('Pointer menyentuh tombol!')">
+     Hover on Me
+    </button>
+   </section>
+   <section class="panel">
+    <h2>
+     Dynamic Alert
+    </h2>
+    <label for="message">
+     Masukkan pesan
+    </label>
+    <input id="message" placeholder="Tulis pesan di sini" type="text"/>
+    <button onclick="showMessage()">
+     Show
+    </button>
+   </section>
+  </main>
+  <script src="js/alert.js">
+  </script>
+ </body>
+</html>
+

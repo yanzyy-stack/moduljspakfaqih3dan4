@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Set and Get Value
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main class="page">
+   <a class="toplink" href="index.html">
+    &larr; Kembali ke beranda
+   </a>
+   <h1>
+   Set and Get Value
+   </h1>
+   <p>
+    Bagas Ardiansyah &middot; XI RPL &middot; Absen 09
+   </p>
+   <section class="panel">
+    <h2>
+     Hitung Luas Persegi Panjang
+    </h2>
+    <div class="form-row">
+     <div class="field">
+      <label for="panjang">
+       Panjang
+      </label>
+      <input id="panjang" min="0" placeholder="Contoh: 12" type="number"/>
+     </div>
+     <div class="field">
+      <label for="lebar">
+       Lebar
+      </label>
+      <input id="lebar" min="0" placeholder="Contoh: 5" type="number"/>
+     </div>
+    </div>
+    <button onclick="hitungLuas()">
+     Hitung
+    </button>
+    <label for="hasil">
+     Hasil luas
+    </label>
+    <input id="hasil" placeholder="Hasil akan muncul di sini" readonly=""/>
+    <p aria-live="polite" class="result" id="keterangan">
+    </p>
+   </section>
+  </main>
+  <script src="js/set-get-value.js">
+  </script>
+ </body>
+</html>
+
